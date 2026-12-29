@@ -47,6 +47,26 @@ sections:
   #     show_date: false
   #     show_read_time: false
   #     show_read_more: false
+  - block: page-intro
+    id: intro
+    content:
+      text: |-
+        I study how people really talk: how bilingual speakers mix and adapt their languages, which accent features listeners notice, and why small sounds like "uh" matter in conversation. Across these projects I've built datasets, written labeling guidelines and run the analysis. This work helps teams that build voice and speech AI, multilingual products and user research.
+      links_label: Sections
+      links: # target = the id of a section below
+        - name: Projects
+          target: portfolio
+        - name: Featured Publications
+          target: papers
+        - name: Recent Publications
+          target: recent-publications
+        - name: Presentations
+          target: presentations
+        - name: Labs
+          target: labs
+    design:
+      spacing:
+        padding: ["2rem", "0", "0", "0"]
   - block: portfolio
     id: portfolio
     content:
@@ -94,6 +114,7 @@ sections:
       columns: 2
       show_read_time: false
   - block: collection
+    id: recent-publications
     content:
       title: Recent Publications
       archive:
@@ -114,6 +135,7 @@ sections:
   ###########   PRESENTATIONS     ###########    
   ## ──────────────────────────────── ##
   - block: collection
+    id: presentations
     content:
       title: Selected Presentations
       archive:

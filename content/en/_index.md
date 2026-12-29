@@ -43,7 +43,7 @@ sections:
       #   text: Download CV
       #   url: https://leeannvidal.github.io/documents/CV_Resume/Vidal_Covas_CV.pdf
       headings:
-        about: 'Bienvenid@'
+        about: 'Welcome'
         education: ''
         interests: ''
     design:

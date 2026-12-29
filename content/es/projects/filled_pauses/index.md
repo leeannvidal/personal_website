@@ -26,7 +26,7 @@ links:
     url: /es/publications/2022_erker_vidal-covas_spanish/
 
 featured: true
-status: "Activo"
+status: "Publicado"
 draft: false
 ---
 

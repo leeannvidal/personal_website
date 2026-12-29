@@ -1,0 +1,15 @@
+{{/* Page Intro: a paragraph at full page width, with buttons that jump to sections of the page */}}
+{{/* content.text: the paragraph. content.links: list of {name, target}, where target is a section's `id` */}}
+{{- $page := .wcPage -}}
+{{- $content := .wcBlock.content -}}
+<div class="page-intro mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+  {{ with index $content "text" }}
+  <p class="page-intro-text">{{ printf "%v" . | $page.RenderString }}</p>
+  {{ end }}
+  {{ with index $content "links" }}
+  <nav class="page-intro-jump" aria-label="{{ index $content "links_label" | default "Sections" }}">
+    {{ range . }}<a href="#{{ .target }}">{{ .name }}</a>
+    {{ end }}
+  </nav>
+  {{ end }}
+</div>

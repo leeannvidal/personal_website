@@ -34,7 +34,7 @@ links:
 featured: true
 
 # Add status of project to top right of porfolio card
-status: "Active"
+status: "Published"
 
 # Draft
 draft: false

@@ -22,7 +22,7 @@ links:
     url: /es/publications/2014_orozco_mendez-vallejo_vidal-covas_conference-paper/
 
 featured: true
-status: "Activo"
+status: "Publicado"
 draft: false
 ---
 

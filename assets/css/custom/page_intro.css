@@ -1,0 +1,66 @@
+/* ==========================================================================
+   PAGE INTRO - full-width paragraph and jump-to-section buttons
+   ========================================================================== */
+
+.page-intro-text {
+  font-size: 1.2rem;
+  line-height: 1.7;
+  margin: 0;
+  color: var(--color-gray-700);
+}
+
+.page-intro-jump {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin-top: 1.25rem;
+}
+
+.page-intro-jump a {
+  padding: 0.4rem 1rem;
+  border-radius: 26px;
+  border: 1px solid var(--color-primary-300);
+  background-color: var(--color-primary-200);
+  color: var(--color-primary-800);
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.15s ease;
+}
+
+.page-intro-jump a:hover,
+.page-intro-jump a:focus-visible {
+  background-color: var(--color-primary-700);
+  border-color: var(--color-primary-700);
+  color: #fff;
+}
+
+.dark .page-intro-text {
+  color: var(--color-gray-300);
+}
+
+@media (min-width: 768px) {
+  .page-intro-text {
+    text-align: center;
+  }
+
+  .page-intro-jump {
+    justify-content: center;
+  }
+}
+
+/* Only on pages with an intro: glide to the section (the theme already stops below the sticky menu) */
+html:has(.page-intro-jump) {
+  scroll-behavior: smooth;
+}
+
+/* The projects section has its own space on top, so skip most of it */
+body:has(.page-intro-jump) #portfolio {
+  scroll-margin-top: -3rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html:has(.page-intro-jump) {
+    scroll-behavior: auto;
+  }
+}
