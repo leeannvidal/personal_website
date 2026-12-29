@@ -310,10 +310,12 @@
 
         {{/* Card Content - use flex-col to push links to bottom */}}
         <div class="p-5 flex flex-col flex-grow">
+          {{/* Optional `card` wording in a project's front matter: title, summary, applications, skills */}}
+          {{ $card := $item.Params.card | default dict }}
           {{/* Title */}}
           <h3 class="text-lg font-bold text-gray-900 dark:text-white mb-2 group-hover:text-primary-600 dark:group-hover:text-primary-400 transition-colors">
             <a href="{{ $item.RelPermalink }}" class="stretched-link">
-              {{ $item.Title }}
+              {{ with $card.title }}{{ . }}{{ else }}{{ $item.Title }}{{ end }}
             </a>
           </h3>
           
@@ -323,7 +325,27 @@
           {{ if $summary_raw }}
             {{ $summary = strings.TrimSpace (printf "%v" $summary_raw) }}
           {{ end }}
-          {{ if $summary }}
+          {{ if $card.summary }}
+          <div class="project-card-detail">
+            <p>{{ $card.summary | $page.RenderString }}</p>
+            {{ with $card.applications }}
+            <p class="project-card-label">{{ cond (eq site.Language.Lang "es") "Aplicaciones en la industria" "Where this applies in industry" }}</p>
+            <ul>
+              {{ range . }}{{ $parts := split . ": " }}
+              <li>{{ if gt (len $parts) 1 }}<strong>{{ index $parts 0 }}:</strong> {{ delimit (after 1 $parts) ": " }}{{ else }}{{ . }}{{ end }}</li>
+              {{ end }}
+            </ul>
+            {{ end }}
+            {{ with $card.skills }}
+            <p class="project-card-label">{{ cond (eq site.Language.Lang "es") "Lo que hice" "What I did" }}</p>
+            <div class="flex flex-wrap gap-1.5">
+              {{ range . }}
+              <span class="px-2 py-0.5 text-xs font-medium rounded-md bg-primary-100 dark:bg-primary-500/10 text-primary-700 dark:text-primary-300 border border-primary-200 dark:border-primary-500/20 h-fit">{{ . }}</span>
+              {{ end }}
+            </div>
+            {{ end }}
+          </div>
+          {{ else if $summary }}
           <p class="text-sm text-gray-600 dark:text-gray-400 line-clamp-2 mb-4">
             {{ $summary | $page.RenderString }}
           </p>
@@ -354,7 +376,10 @@
               {{ end }}
             {{ end }}
           {{ end }}
-          {{ if gt (len $tech_stack) 0 }}
+          {{ if and $card.skills (gt (len $tech_stack) 0) }}
+          {{/* Cards with skill tags list their tools in a quieter line */}}
+          <p class="project-card-tools">{{ cond (eq site.Language.Lang "es") "Herramientas:" "Tools:" }} {{ delimit $tech_stack ", " }}</p>
+          {{ else if gt (len $tech_stack) 0 }}
           <div class="flex flex-wrap gap-1.5 mb-4 min-h-[3.5rem]">
             {{ range first 6 $tech_stack }}
             <span class="px-2 py-0.5 text-xs font-medium rounded-md bg-primary-100 dark:bg-primary-500/10 text-primary-700 dark:text-primary-300 border border-primary-200 dark:border-primary-500/20 h-fit">

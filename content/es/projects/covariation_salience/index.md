@@ -39,6 +39,20 @@ links:
 featured: true
 status: "En progreso"
 draft: false
+
+# Wording for the project card only (this page keeps its own title and text)
+card:
+  title: "¿Qué rasgos del acento nota la gente, y decide eso lo que cambia?"
+  summary: "Analicé conversaciones grabadas de hablantes de español puertorriqueños y dominicanos en Boston para ver qué rasgos de pronunciación conservan, cuáles se acercan al inglés y cuáles usan para marcar su identidad. Redacté las pautas de etiquetado y los controles de calidad, y luego construí un flujo de análisis reproducible."
+  applications:
+    - "Reconocimiento de voz y asistentes de voz: qué rasgos del acento debe manejar un modelo para funcionar con usuarios bilingües"
+    - "Calidad de datos: un manual de anotación probado y un proceso de control de calidad que otros pueden seguir"
+    - "Localización: decidir qué rasgos regionales le importan a un público local"
+  skills:
+    - "Pautas de anotación"
+    - "Control de calidad de datos"
+    - "Modelado estadístico"
+    - "Flujos reproducibles"
 ---
 
 Investigo cómo la *notoriedad*—o **saliencia**—de diferentes rasgos lingüísticos moldea la manera en que las personas usan y adaptan el lenguaje en contextos de contacto con otros dialectos e idiomas. En lugar de analizar los rasgos uno por uno, examino cómo los **rasgos de menor y mayor saliencia** se distribuyen juntos para entender cuándo los hablantes convergen hacia otra lengua, mantienen sus propios patrones o reutilizan rasgos como marcadores de identidad. Este enfoque integra morfosintaxis, fonética y discurso, e incorpora anotación reproducible y modelado cuantitativo de múltiples tipos de rasgos.

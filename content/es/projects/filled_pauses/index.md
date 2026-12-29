@@ -28,6 +28,19 @@ links:
 featured: true
 status: "Publicado"
 draft: false
+
+# Wording for the project card only (this page keeps its own title and text)
+card:
+  title: "Lo que «eh» y «um» nos dicen de los hablantes bilingües"
+  summary: "Hasta los sonidos de vacilación cambian con la experiencia con el inglés: los hablantes bilingües de español en Boston acercan poco a poco su «eh» al «uh» del inglés. Estos pequeños sonidos también ayudan a mantener el turno de palabra y a indicar que falta algo por decir."
+  applications:
+    - "IA conversacional: turnos y pausas naturales en asistentes de voz y en la conversión de texto a voz"
+    - "Productos para centros de atención: usé esta investigación para mostrar por qué entrenar a los agentes para que dejaran de decir «um» perjudicaría la experiencia del cliente, y la función se descartó"
+    - "Reconocimiento de voz: manejo de las vacilaciones en español y en el habla bilingüe"
+  skills:
+    - "Medición acústica"
+    - "Datos de habla"
+    - "Investigación convertida en decisiones de producto"
 ---
 
 Cuando las personas hablan, a menudo hacen pausas con sonidos cortos como *uh*, *ah* o *eh* mientras planifican lo que van a decir. Estas **pausas llenas** mantienen el turno conversacional y ayudan a los oyentes a seguir el hilo, pero varían según el idioma. Los hablantes de inglés tienden a usar *uh/um*, mientras que los de español suelen usar más *eh/em*. Este proyecto investiga cómo los hablantes bilingües de español en Boston utilizan estos pequeños sonidos de vacilación, revelando cómo el habla cotidiana refleja patrones de **contacto lingüístico y cambio sonoro**.

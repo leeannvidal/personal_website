@@ -21,6 +21,9 @@ tags:
 #   caption: ""
 #   focal_point: Smart
 
+tech_stack:
+  - Goldvarb
+
 # Links displayed as buttons
 links:
   - name: "Master's Thesis (2013)"
@@ -38,6 +41,18 @@ status: "Published"
 
 # Draft
 draft: false
+
+# Wording for the project card only (this page keeps its own title and text)
+card:
+  title: "When do Spanish speakers say \"yo\" and when do they drop it?"
+  summary: "Spanish lets speakers drop words like \"I\" or \"she\". I interviewed Puerto Rican speakers in Puerto Rico and Louisiana, transcribed the conversations and modeled when they include the pronoun."
+  applications:
+    - "Spanish language technology: generating and evaluating text that sounds natural to Caribbean speakers"
+    - "User research: planning and running interviews, then turning them into findings"
+  skills:
+    - "User interviews"
+    - "Transcription"
+    - "Dialect expertise"
 ---
 
 In Spanish, finite verbs can occur **with or without an expressed subject pronoun** — as in *yo hablo* 'I speak' vs. *hablo* '(I) speak' — without altering the meaning. Drawing on sociolinguistic interviews from Puerto Rican speakers in Louisiana and Puerto Rico, I examine how grammatical and discourse constraints pattern this variation. Results reveal **Caribbean-typical pronoun rates (~37%)** and show that internal morphosyntactic factors, not English contact, drive pronoun use in this sample.

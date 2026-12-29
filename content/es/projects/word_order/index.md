@@ -29,6 +29,19 @@ links:
 featured: true
 status: "Publicado"
 draft: false
+
+# Wording for the project card only (this page keeps its own title and text)
+card:
+  title: "¿Suena bien este orden de palabras? Un experimento en línea en América Latina"
+  summary: "Diseñé y llevé a cabo una encuesta en línea en la que hablantes del Caribe, Chile y México valoraron oraciones. El significado del verbo y el contexto determinaron en conjunto qué orden de palabras preferían."
+  applications:
+    - "Investigación de UX y de producto: diseñar un estudio de preferencias en línea, reclutar participantes y analizar los resultados"
+    - "Localización y calidad de contenido: comprobar si lo que suena natural varía según el país"
+    - "Evaluación de modelos: tareas de valoración humana como las que se usan para juzgar resultados de IA"
+  skills:
+    - "Diseño experimental"
+    - "Reclutamiento de participantes"
+    - "Análisis de encuestas"
 ---
 
 ¿Cómo juzgan los hablantes de español los órdenes **Sujeto-Verbo (SV)** frente a **Verbo-Sujeto (VS)**, y cómo el **tipo de verbo** (*inergativo* vs. *inacusativo*) y la **condición pragmática** (*foco amplio*, *foco estrecho sobre el sujeto*, *sujeto dado*) moldean esos juicios? A través de un experimento controlado en línea, pongo a prueba los vínculos entre la **estructura argumental** y la **estructura informativa** en cuatro dialectos latinoamericanos.

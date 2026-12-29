@@ -57,6 +57,20 @@ status: "Ongoing"
 
 # Draft
 draft: false
+
+# Wording for the project card only (this page keeps its own title and text)
+card:
+  title: "Which accent features do people notice, and does that decide what changes?"
+  summary: "I analyzed recorded conversations of Puerto Rican and Dominican Spanish speakers in Boston to see which pronunciation features they keep, which drift toward English, and which they use to signal identity. I wrote the labeling guidelines and quality checks, then built a reproducible analysis pipeline."
+  applications:
+    - "Speech recognition and voice assistants: which accent features a model must handle to work for bilingual users"
+    - "Data quality: a tested annotation manual and QA process that others can follow"
+    - "Localization: deciding which regional features matter to a local audience"
+  skills:
+    - "Annotation guidelines"
+    - "Data QA"
+    - "Statistical modeling"
+    - "Reproducible pipelines"
 ---
 
 I investigate how the *noticeability*—or **salience**—of different linguistic features shapes how people use and adapt language in contexts of contact with other dialects and languages. Instead of analyzing features one by one, I look at how **lower- and higher-salience features** pattern together to understand when speakers converge toward another language, maintain their own patterns, or repurpose features as identity markers. This approach bridges morphosyntax, phonetics, and discourse, integrating reproducible annotation and quantitative modeling across multiple feature types.

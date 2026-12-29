@@ -1,0 +1,48 @@
+/* ==========================================================================
+   PROJECT CARDS - longer wording (projects with `card` in their front matter)
+   ========================================================================== */
+
+.project-card-detail {
+  margin-bottom: 1rem;
+  font-size: 0.9rem;
+  line-height: 1.6;
+  color: var(--color-gray-600);
+}
+
+.project-card-detail p {
+  margin: 0 0 0.75rem;
+}
+
+.project-card-detail .project-card-label {
+  margin-bottom: 0.35rem;
+  font-weight: 700;
+  color: var(--color-primary-700);
+}
+
+.project-card-detail ul {
+  list-style: disc;
+  margin: 0 0 0.75rem;
+  padding-left: 1.15rem;
+}
+
+.project-card-detail li {
+  margin-bottom: 0.3rem;
+}
+
+.project-card-tools {
+  margin: 0 0 1rem;
+  font-size: 0.8rem;
+  color: var(--color-gray-500);
+}
+
+.dark .project-card-tools {
+  color: var(--color-gray-400);
+}
+
+.dark .project-card-detail {
+  color: var(--color-gray-400);
+}
+
+.dark .project-card-detail .project-card-label {
+  color: var(--color-primary-300);
+}

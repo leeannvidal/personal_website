@@ -41,6 +41,19 @@ featured: true
 status: "Published"
 # Draft
 draft: false
+
+# Wording for the project card only (this page keeps its own title and text)
+card:
+  title: "What \"uh\" and \"um\" tell us about bilingual speakers"
+  summary: "Even hesitation sounds shift with English experience: bilingual Spanish speakers in Boston gradually move their \"eh\" toward the English \"uh\". These small sounds also help speakers hold the floor and signal that more is coming."
+  applications:
+    - "Conversational AI: natural turn-taking and pauses in voice assistants and text-to-speech"
+    - "Contact-center products: I used this research to show why coaching agents to stop saying \"um\" would hurt customer experience, and the feature was dropped"
+    - "Speech recognition: handling hesitations in Spanish and bilingual speech"
+  skills:
+    - "Acoustic measurement"
+    - "Speech data"
+    - "Turning research into product decisions"
 ---
 
 When people speak, they often pause with short sounds like *uh*, *ah*, or *eh* while planning what to say next. These **filled pauses** keep the conversational floor and help listeners follow along—yet they vary across languages. English speakers tend to say *uh/um*, while Spanish speakers more often use *eh/em*. This project investigates how bilingual Spanish speakers in Boston use these tiny hesitation sounds, revealing how everyday speech encodes patterns of **language contact and sound change**.

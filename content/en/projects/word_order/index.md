@@ -42,6 +42,19 @@ status: "Published"
 
 # Draft
 draft: false
+
+# Wording for the project card only (this page keeps its own title and text)
+card:
+  title: "Does word order sound right? An online experiment across Latin America"
+  summary: "I designed and ran an online survey in which speakers from the Caribbean, Chile and Mexico rated sentences. Verb meaning and context together shaped which word order people preferred."
+  applications:
+    - "UX and product research: designing, recruiting for and analyzing an online preference study"
+    - "Localization and content quality: testing whether what sounds natural differs by country"
+    - "Model evaluation: human rating tasks like the ones used to judge AI output"
+  skills:
+    - "Experiment design"
+    - "Participant recruitment"
+    - "Survey analysis"
 ---
 
 How do Spanish speakers judge **Subject-Verb (SV)** vs. **Verb-Subject (VS)** word orders—and how do **verb type** (*unergative* vs. *unaccusative*) and **pragmatic condition** (*wide focus*, *subject-narrow focus*, *subject-given*) shape those judgments? Using a controlled, online experiment, I test links between **argument structure** and **information structure** in four Latin American dialects.
