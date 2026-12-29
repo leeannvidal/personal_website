@@ -26,6 +26,7 @@ tags:
 
 image:
   caption: "Tasa de vocal de pausa llena centralizada por porcentaje de interlocutores solo en español y edad de llegada."
+  fit: contain
 
 links:
   - type: pdf

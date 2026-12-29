@@ -43,6 +43,7 @@ tags:
 image:
   # filename: featured.jpg
   caption: "Rate of Centralized FP-vowel by Percent Interlocutors Spanish Only and Age of Arrival."
+  fit: contain # show the whole graph on the card, uncropped
 #   focal_point: Smart
 
 # # Links
