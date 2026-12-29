@@ -28,7 +28,7 @@ featured: true
 ## Overview
 Communications On Hold produces custom voice content for businesses: on-hold messaging, IVR and call-routing prompts, and radio commercials. Customers choose voices and music by listening to samples, so the website is built around a large audio library that has to be easy to browse on a phone as well as on a desktop.
 
-[Visit the live site](https://communicationsonhold.com)
+{{< button url="https://communicationsonhold.com" new_tab="true" size="md" align="center" icon="globe-alt" style="outline" >}}Visit the live site{{< /button >}}
 
 ## What I Built
 - Designed, built, and deployed the site with Hugo (a heavily customized HugoBlox theme), version-controlled on GitHub with continuous deployment through Netlify

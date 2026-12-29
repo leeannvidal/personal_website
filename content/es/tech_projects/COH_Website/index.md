@@ -28,7 +28,7 @@ featured: true
 ## Descripción General
 Communications On Hold produce contenido de voz personalizado para empresas: mensajes en espera, mensajes de IVR y de enrutamiento de llamadas, y anuncios de radio. Los clientes eligen voces y música escuchando muestras, así que el sitio web gira en torno a una amplia biblioteca de audio que debe ser fácil de explorar tanto en el móvil como en el escritorio.
 
-[Visitar el sitio](https://communicationsonhold.com)
+{{< button url="https://communicationsonhold.com" new_tab="true" size="md" align="center" icon="globe-alt" style="outline" >}}Visitar el sitio{{< /button >}}
 
 ## Lo Que Construí
 - Diseñé, construí y desplegué el sitio con Hugo (un tema HugoBlox muy personalizado), con control de versiones en GitHub y despliegue continuo en Netlify
