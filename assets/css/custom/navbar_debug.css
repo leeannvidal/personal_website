@@ -92,6 +92,22 @@
   }
 }
 
+/* "Menu" button, shown when the page links are hidden */
+#site-header .nav-menu-button {
+  padding: 0.35rem 0.9rem;
+  border-radius: 999px;
+  background-color: #4b5c55;
+  color: #fff;
+  font-size: 0.95rem;
+  font-weight: 700;
+  line-height: 1.4;
+  white-space: nowrap;
+}
+
+#site-header .nav-menu-button:hover {
+  background-color: #3a4842;
+}
+
 /* ==========================================================================
    LANGUAGE SWITCHER
    ========================================================================== */
