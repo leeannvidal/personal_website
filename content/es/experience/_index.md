@@ -43,6 +43,7 @@ sections:
     design:
       spacing:
         padding: ["1rem", "0", "0", "0"]
+      columns: 3
   - block: resume-languages
     content:
       title: Idiomas

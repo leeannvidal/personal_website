@@ -1,0 +1,27 @@
+/* ==========================================================================
+   CV & RÉSUMÉ PAGE - wider sections on computer screens
+   Same width as the Research page. Phones and tablets keep the theme's layout.
+   ========================================================================== */
+
+@media (min-width: 1024px) {
+  /* Intro (only on the page that has the experience timeline) */
+  body:has(#section-resume-experience) #section-dev-hero .max-w-5xl,
+  /* Education and Experience */
+  #section-resume-experience > .max-w-4xl,
+  /* Skills, Languages, Awards */
+  #section-resume-skills > .grid,
+  #section-resume-languages > .max-w-prose,
+  #section-resume-awards > .max-w-prose {
+    width: 100%;
+    max-width: 80rem;
+    padding-inline: 2rem;
+  }
+
+  #section-resume-skills > .grid {
+    column-gap: 3rem;
+  }
+
+  #section-resume-awards .prose {
+    max-width: none;
+  }
+}
