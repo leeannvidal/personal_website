@@ -27,6 +27,7 @@ tags:
 
 image:
   caption: "Uso habitual del idioma con los interlocutores."
+  fit: contain
 
 links:
   - name: Open Access PDF

@@ -39,6 +39,7 @@ tags:
 image:
   # filename: featured.png
   caption: "Habitual language use with interlocutors."
+  fit: contain # show the whole graph on the card, uncropped
   # focal_point: Smart
 
 # Links

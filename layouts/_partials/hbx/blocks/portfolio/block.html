@@ -453,7 +453,7 @@
             {{ end }}
           {{ end }}
           {{ if gt (len $links) 0 }}
-          <div class="flex items-center gap-3 pt-3 border-t border-gray-100 dark:border-white/5 mt-auto">
+          <div class="flex flex-wrap items-center gap-2 pt-3 border-t border-gray-100 dark:border-white/5 mt-auto">
             {{ range $links }}
               {{ $icon := index . "icon" | default "link" }}
               {{ $label := index . "label" | default (i18n "portfolio_link_default" | default "Link") }}

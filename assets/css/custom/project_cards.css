@@ -46,3 +46,41 @@
 .dark .project-card-detail .project-card-label {
   color: var(--color-primary-300);
 }
+
+/* ==========================================================================
+   FEATURED PUBLICATIONS AND LABS - same width and spacing as the project cards
+   ========================================================================== */
+
+:is(#papers, #labs) > div:has(> .container) {
+  width: 100%;
+  max-width: 80rem;
+  margin-inline: auto;
+  padding-inline: 1rem;
+}
+
+:is(#papers, #labs) > div > .container {
+  max-width: none;
+  padding-inline: 0;
+}
+
+:is(#papers, #labs) > div > .container > .grid {
+  gap: 1.5rem;
+}
+
+@media (max-width: 639px) {
+  :is(#papers, #labs) .group > .p-8 {
+    padding: 1.25rem;
+  }
+}
+
+@media (min-width: 640px) {
+  :is(#papers, #labs) > div:has(> .container) {
+    padding-inline: 1.5rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  :is(#papers, #labs) > div:has(> .container) {
+    padding-inline: 2rem;
+  }
+}
