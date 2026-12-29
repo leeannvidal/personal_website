@@ -108,6 +108,13 @@
   background-color: #3a4842;
 }
 
+/* Phones: name on its own line, so the language choice and Menu button stay together on the right */
+@media (max-width: 560px) {
+  #site-header .navbar > div:first-child {
+    flex: 0 0 100%;
+  }
+}
+
 /* ==========================================================================
    LANGUAGE SWITCHER
    ========================================================================== */
